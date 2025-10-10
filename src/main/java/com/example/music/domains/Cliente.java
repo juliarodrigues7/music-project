@@ -19,7 +19,4 @@ public class Cliente {
     @GeneratedValue(strategy = GenerationType.UUID)
     private String id;
     private String nome;
-    private String email;
 }
-
-// LINDOVASL    
