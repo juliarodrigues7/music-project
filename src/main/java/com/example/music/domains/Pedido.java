@@ -3,13 +3,12 @@ package com.example.music.domains;
 import jakarta.persistence.*;
 import lombok.*;
 
-@With
 @Entity
-@Getter
-@Builder
-@NoArgsConstructor
+@Table(name = "pedido")
 @AllArgsConstructor
-@EqualsAndHashCode
+@NoArgsConstructor
+@Getter
+@Setter
 public class Pedido {
 
     @Id
@@ -18,4 +17,5 @@ public class Pedido {
     @OneToOne
     @JoinColumn(name = "musica_id")
     private Musica musica;
+
 }

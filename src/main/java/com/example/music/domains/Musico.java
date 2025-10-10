@@ -1,17 +1,14 @@
 package com.example.music.domains;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 import lombok.*;
 
-@With
-@Getter
 @Entity
-@Builder
-@NoArgsConstructor
+@Table(name = "musico")
 @AllArgsConstructor
+@NoArgsConstructor
+@Getter
+@Setter
 @EqualsAndHashCode
 public class Musico {
 
