@@ -1,9 +1,6 @@
 package com.example.music.domains;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 import lombok.*;
 
 @With
@@ -13,10 +10,12 @@ import lombok.*;
 @NoArgsConstructor
 @AllArgsConstructor
 @EqualsAndHashCode
-public class Pedido extends Musica {
+public class Pedido {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private String id;
-
+    @OneToOne
+    @JoinColumn(name = "musica_id")
+    private Musica musica;
 }

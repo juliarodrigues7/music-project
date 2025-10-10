@@ -19,5 +19,6 @@ public class Musica {
     @GeneratedValue(strategy = GenerationType.UUID)
     private String id;
     private String titulo;
+    private String artista;
     private String genero;
 }

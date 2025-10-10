@@ -18,7 +18,8 @@ public class Musico {
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
     private String id;
-    private String name;
+    private String nome;
     private String email;
+    private String senha;
 
 }
